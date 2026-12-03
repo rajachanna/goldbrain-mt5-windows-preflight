@@ -14,3 +14,9 @@ Open Settings > Secrets and variables > Actions > New repository secret, create 
 Workflow does not auto-run on pushes; without secrets it stops before terminal installation. The temporary terminal configuration file is deleted after probing; no secret values are logged. Login approval or interactive authentication may still be needed.
 
 MT5 quotes are indicative broker-source historical data, not executable fill guarantees. Separate tick-use rights and OOS quality gates must pass before training.
+
+---
+
+### Contact & Collaboration
+
+**Telegram:** [@Mukhtiarali_99](https://t.me/Mukhtiarali_99)
